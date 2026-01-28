@@ -1,7 +1,7 @@
 ##### Installation
 
 ```sh
-pip install git+https://github.com/TheChampu/TheAPI@main
+pip install git+https://github.com/lll-DEADLY-VENOM-lll/TheApi@main
 ```
 
 ---
